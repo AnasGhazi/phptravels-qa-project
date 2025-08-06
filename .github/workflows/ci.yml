@@ -2,9 +2,9 @@ name: QA Automation CI
 
 on:
   push:
-    branches: [main]
+    branches: [Master]
   pull_request:
-    branches: [main]
+    branches: [Master]
 
 jobs:
   test:
